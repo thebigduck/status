@@ -5,16 +5,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/api.lexicor.io.ico",
     "slug": "lexicor-api",
     "status": "up",
-    "uptime": "99.94%",
+    "uptime": "99.95%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "99.94%",
-    "time": 237,
-    "timeDay": 148,
-    "timeWeek": 176,
-    "timeMonth": 214,
-    "timeYear": 237,
+    "uptimeYear": "99.95%",
+    "time": 236,
+    "timeDay": 208,
+    "timeWeek": 188,
+    "timeMonth": 213,
+    "timeYear": 236,
     "dailyMinutesDown": {
       "2026-08-14": 108
     }
@@ -31,9 +31,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 262,
-    "timeDay": 117,
-    "timeWeek": 166,
-    "timeMonth": 236,
+    "timeDay": 244,
+    "timeWeek": 174,
+    "timeMonth": 239,
     "timeYear": 262,
     "dailyMinutesDown": {}
   },
@@ -48,11 +48,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 416,
-    "timeDay": 399,
-    "timeWeek": 306,
-    "timeMonth": 318,
-    "timeYear": 416,
+    "time": 415,
+    "timeDay": 289,
+    "timeWeek": 320,
+    "timeMonth": 319,
+    "timeYear": 415,
     "dailyMinutesDown": {}
   }
 ]
